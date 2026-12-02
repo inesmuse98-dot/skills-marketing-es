@@ -1,0 +1,19 @@
+{
+  "name": "skills-marketing-es",
+  "owner": {
+    "name": "Inés Muse",
+    "url": "https://inesmuse.com"
+  },
+  "metadata": {
+    "description": "Skills de marketing para Claude en español: CRO, copywriting, SEO, anuncios, email, precios y crecimiento. Traducción de marketingskills de Corey Haines (MIT).",
+    "version": "1.0.0",
+    "repository": "https://github.com/inesmuse98-dot/skills-marketing-es"
+  },
+  "plugins": [
+    {
+      "name": "skills-marketing-es",
+      "description": "53 skills de marketing en español: CRO, copywriting, cold email, prospección, SEO, SEO para IA, anuncios, SMS, creatividades, vídeo, imagen, co-marketing, churn, precios, referidos, revops, ventas, investigación de clientes, arquitectura web, planes de marketing, relaciones públicas, ofertas, eventos y más. Basado en marketingskills de Corey Haines (MIT).",
+      "source": "./"
+    }
+  ]
+}
